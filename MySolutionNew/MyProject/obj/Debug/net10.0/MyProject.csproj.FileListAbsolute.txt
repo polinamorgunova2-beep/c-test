@@ -1,0 +1,11 @@
+D:\Студенты\c#test\MySolutionNew\MyProject\bin\Debug\net10.0\MyProject.deps.json
+D:\Студенты\c#test\MySolutionNew\MyProject\bin\Debug\net10.0\MyProject.dll
+D:\Студенты\c#test\MySolutionNew\MyProject\bin\Debug\net10.0\MyProject.pdb
+D:\Студенты\c#test\MySolutionNew\MyProject\obj\Debug\net10.0\MyProject.GeneratedMSBuildEditorConfig.editorconfig
+D:\Студенты\c#test\MySolutionNew\MyProject\obj\Debug\net10.0\MyProject.AssemblyInfoInputs.cache
+D:\Студенты\c#test\MySolutionNew\MyProject\obj\Debug\net10.0\MyProject.AssemblyInfo.cs
+D:\Студенты\c#test\MySolutionNew\MyProject\obj\Debug\net10.0\MyProject.csproj.CoreCompileInputs.cache
+D:\Студенты\c#test\MySolutionNew\MyProject\obj\Debug\net10.0\MyProject.dll
+D:\Студенты\c#test\MySolutionNew\MyProject\obj\Debug\net10.0\refint\MyProject.dll
+D:\Студенты\c#test\MySolutionNew\MyProject\obj\Debug\net10.0\MyProject.pdb
+D:\Студенты\c#test\MySolutionNew\MyProject\obj\Debug\net10.0\ref\MyProject.dll
